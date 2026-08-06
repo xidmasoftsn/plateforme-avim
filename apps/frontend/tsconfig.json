@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    /*"outDir": "./dist",*/
+    "paths": {
+      "@plateforme_AVIM/shared": ["../../packages/shared/src"]
+    }
+  },
+  "include": ["src", "vite-env.d.ts"]
+}

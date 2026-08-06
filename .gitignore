@@ -1,0 +1,10 @@
+# Dépendances
+node_modules/
+# Builds
+dist/
+# Variables d’environnement locales
+.env
+# Logs
+*.log
+# Fichiers système
+.DS_Store
